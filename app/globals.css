@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), "SF Pro Display", system-ui, sans-serif;
+
+  --color-brand-primary: #533afd;
+  --color-brand-hover: #b9b9f9;
+  --color-accent-green: #81b81a;
+  --color-accent-orange: #ff6118;
+  --color-accent-blue: #000eff;
+  --color-canvas: #ffffff;
+  --color-surface-canvas-light: #f8fafd;
+  --color-surface-subtle: #e5edf5;
+  --color-surface-dark: #061b31;
+  --color-surface-darker: #1a2c44;
+  --color-border-dark: #000000;
+  --color-border-muted: #64748d;
+  --color-border-light: #e5edf5;
+  --color-border-input: #273951;
+  --color-text-primary: #000000;
+  --color-text-dark: #061b31;
+  --color-text-secondary: #50617a;
+  --color-text-muted: #64748d;
+  --color-text-tertiary: #3c4f69;
+  --color-text-input: #273951;
+
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 6px;
+  --radius-xl: 16px;
+
+  --shadow-sm: 0 3px 6px 0 rgba(23, 23, 23, 0.06);
+  --shadow-md: 0 15px 35px 0 rgba(23, 23, 23, 0.08);
+}
+
+@layer base {
+  * {
+    @apply border-border-light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-canvas text-text-primary antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-6 py-16 md:px-12 md:py-24 lg:px-16;
+  }
+
+  .container-narrow {
+    @apply mx-auto w-full max-w-[1200px];
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+.animate-marquee {
+  animation: marquee var(--duration, 40s) linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee var(--duration, 40s) linear infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+}

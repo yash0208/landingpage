@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "Aryansh Tech | Votre partenaire technique — de l'idée au produit",
+    "description": "Partenaires techniques pour les startups et entreprises qui ont besoin de logiciels bien construits. CRM sur mesure, produits IA, sites web et canaux WhatsApp."
+  },
+  "nav": {
+    "work": "Projets",
+    "services": "Services",
+    "approach": "Approche",
+    "contact": "Contact",
+    "cta": "Démarrer une conversation"
+  },
+  "hero": {
+    "prefix": "Nous sommes",
+    "suffix": "des logiciels qui évoluent avec votre entreprise.",
+    "headline": "Partenaires techniques pour les startups et entreprises qui ont besoin de logiciels bien construits.",
+    "subhead": "Des CRM sur mesure et produits IA aux sites web et canaux WhatsApp — nous agissons comme votre CTO et équipe d'ingénierie.",
+    "ctaPrimary": "Démarrer une conversation",
+    "ctaSecondary": "Voir nos projets"
+  },
+  "marquee": {
+    "label": "Technologies que nous utilisons"
+  },
+  "intro": {
+    "label": "Introduction",
+    "title": "Nous accompagnons les fondateurs et opérateurs qui ont besoin d'une équipe technique de confiance."
+  },
+  "work": {
+    "label": "Projets sélectionnés",
+    "title": "Projets que nous avons réalisés",
+    "viewAll": "Voir tous les projets"
+  },
+  "services": {
+    "label": "Ce que nous faisons",
+    "title": "Ingénierie flexible pour chaque étape de croissance",
+    "pillars": {
+      "startup_product_engineering": {
+        "name": "Ingénierie produit & startup",
+        "summary": "CRM sur mesure, outils ops, MVPs et logiciels métier pour startups.",
+        "bullets": [
+          "CRM sur mesure pour la supply chain et la logistique",
+          "Tableaux de bord ops et automatisation des workflows",
+          "MVPs et produits v1"
+        ]
+      },
+      "fractional_cto": {
+        "name": "CTO fractionnaire & leadership technique",
+        "summary": "Stratégie technique, architecture et livraison pour fondateurs non techniques.",
+        "bullets": [
+          "Stratégie et architecture technique",
+          "Choix de stack et décisions build vs buy",
+          "Supervision de bout en bout du développement"
+        ]
+      },
+      "local_business_digitalization": {
+        "name": "Digitalisation des entreprises locales",
+        "summary": "Sites web, canaux WhatsApp et présence digitale pour entreprises locales.",
+        "bullets": [
+          "Sites web et landing pages",
+          "Intégration WhatsApp Business",
+          "Flux de réservation, demande et catalogue"
+        ]
+      },
+      "ai_innovation": {
+        "name": "IA & innovation",
+        "summary": "Apps LLM, agents et IA de production intégrée aux workflows réels.",
+        "bullets": [
+          "Applications et agents intégrés aux LLM",
+          "Pipelines d'intelligence documentaire",
+          "Du prototype à la production"
+        ]
+      }
+    }
+  },
+  "approach": {
+    "label": "Comment nous travaillons",
+    "title": "Modèles d'engagement adaptés à votre stade",
+    "bestForLabel": "Idéal pour",
+    "models": {
+      "project": {
+        "name": "Projet ponctuel",
+        "description": "MVP ou module à périmètre fixe avec calendrier défini.",
+        "bestFor": "Livrable clair, calendrier défini"
+      },
+      "fractional": {
+        "name": "CTO fractionnaire",
+        "description": "Leadership technique continu plus développement sélectif.",
+        "bestFor": "Startups ayant besoin de stratégie et exécution"
+      },
+      "retainer": {
+        "name": "Retainer / livraison continue",
+        "description": "Partenariat mensuel pour fonctionnalités, corrections et roadmap.",
+        "bestFor": "Produits post-MVP et entreprises en croissance"
+      },
+      "sprint": {
+        "name": "Sprint de digitalisation",
+        "description": "Forfait 2–4 semaines : site web, WhatsApp et canaux essentiels.",
+        "bestFor": "Entreprises locales passant au digital rapidement"
+      }
+    }
+  },
+  "testimonials": {
+    "label": "Ce que disent nos clients"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Mieux commence ici — construisons ensemble.",
+    "subtitle": "Dites-nous ce que vous construisez, ou contactez-nous directement.",
+    "general": "Général",
+    "newBusiness": "Nouveaux projets",
+    "bookCall": "Réserver un appel découverte",
+    "form": {
+      "name": "Nom",
+      "email": "E-mail",
+      "company": "Entreprise (optionnel)",
+      "message": "Que construisez-vous ?",
+      "submit": "Envoyer",
+      "submitting": "Envoi…",
+      "success": "Merci — nous vous recontacterons bientôt.",
+      "error": "Une erreur s'est produite. Réessayez ou écrivez-nous directement."
+    }
+  },
+  "footer": {
+    "company": "Entreprise",
+    "services": "Services",
+    "copyright": "© {year} Aryansh Tech. Tous droits réservés."
+  },
+  "clientTypes": {
+    "startup": "Startup",
+    "enterprise": "Entreprise",
+    "local_business": "Entreprise locale",
+    "ai_innovation": "IA / Innovation"
+  }
+}

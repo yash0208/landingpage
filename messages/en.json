@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "Aryansh Tech | Your technical partner — from idea to product",
+    "description": "Technical partners for startups and businesses that need software built right. Custom CRMs, AI products, websites, and WhatsApp channels."
+  },
+  "nav": {
+    "work": "Work",
+    "services": "Services",
+    "approach": "Approach",
+    "contact": "Contact",
+    "cta": "Start a conversation"
+  },
+  "hero": {
+    "prefix": "We are",
+    "suffix": "software that grows with your business.",
+    "headline": "Technical partners for startups and businesses that need software built right.",
+    "subhead": "From custom CRMs and AI products to websites and WhatsApp channels — we act as your CTO and engineering team.",
+    "ctaPrimary": "Start a conversation",
+    "ctaSecondary": "See our work"
+  },
+  "marquee": {
+    "label": "Technologies we ship with"
+  },
+  "intro": {
+    "label": "Introduction",
+    "title": "We partner with founders and operators who need a trusted technical team."
+  },
+  "work": {
+    "label": "Selected work",
+    "title": "Projects we've built",
+    "viewAll": "View all projects"
+  },
+  "services": {
+    "label": "What we do",
+    "title": "Flexible engineering for every stage of growth",
+    "pillars": {
+      "startup_product_engineering": {
+        "name": "Startup & product engineering",
+        "summary": "Custom CRMs, ops tools, MVPs, and domain-specific software for startups.",
+        "bullets": [
+          "Custom CRM for supply chain and logistics",
+          "Operations dashboards and workflow automation",
+          "MVP and v1 product builds"
+        ]
+      },
+      "fractional_cto": {
+        "name": "Fractional CTO & technical leadership",
+        "summary": "Technical strategy, architecture, and delivery for non-technical founders.",
+        "bullets": [
+          "Technical strategy and architecture",
+          "Stack selection and build vs buy decisions",
+          "End-to-end development oversight"
+        ]
+      },
+      "local_business_digitalization": {
+        "name": "Local business digitalization",
+        "summary": "Websites, WhatsApp channels, and digital presence for local businesses.",
+        "bullets": [
+          "Business websites and landing pages",
+          "WhatsApp Business integration",
+          "Booking, inquiry, and catalog flows"
+        ]
+      },
+      "ai_innovation": {
+        "name": "AI & innovation builds",
+        "summary": "LLM apps, agents, and production AI integrated into real workflows.",
+        "bullets": [
+          "LLM-integrated applications and agents",
+          "Document intelligence pipelines",
+          "Prototype to production hardening"
+        ]
+      }
+    }
+  },
+  "approach": {
+    "label": "How we work",
+    "title": "Engagement models that fit your stage",
+    "bestForLabel": "Best for",
+    "models": {
+      "project": {
+        "name": "Project build",
+        "description": "Fixed scope MVP or module with a defined timeline.",
+        "bestFor": "Clear deliverable, defined timeline"
+      },
+      "fractional": {
+        "name": "Fractional CTO",
+        "description": "Ongoing technical leadership plus selective hands-on build.",
+        "bestFor": "Startups needing strategy and execution"
+      },
+      "retainer": {
+        "name": "Retainer / continuous delivery",
+        "description": "Monthly partnership for features, fixes, and roadmap.",
+        "bestFor": "Post-MVP products and growing businesses"
+      },
+      "sprint": {
+        "name": "Digitalization sprint",
+        "description": "2–4 week package: website, WhatsApp, and core channels.",
+        "bestFor": "Local businesses going online fast"
+      }
+    }
+  },
+  "testimonials": {
+    "label": "What clients say"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Better begins here — let's build it together.",
+    "subtitle": "Tell us what you're building, or reach out directly.",
+    "general": "General",
+    "newBusiness": "New business",
+    "bookCall": "Book a discovery call",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "company": "Company (optional)",
+      "message": "What are you building?",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "success": "Thanks — we'll be in touch soon.",
+      "error": "Something went wrong. Please try again or email us directly."
+    }
+  },
+  "footer": {
+    "company": "Company",
+    "services": "Services",
+    "copyright": "© {year} Aryansh Tech. All rights reserved."
+  },
+  "clientTypes": {
+    "startup": "Startup",
+    "enterprise": "Enterprise",
+    "local_business": "Local business",
+    "ai_innovation": "AI / Innovation"
+  }
+}
